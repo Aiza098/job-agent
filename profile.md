@@ -5,7 +5,7 @@ This repo is public, so do not put your phone number, email or home address here
 # Professional Profile
 
 Name: Aiza Faiz
-Location: Chakwal,  islmabad Pakistan (Open to remote work)
+Location: Chakwal,  islamabad Pakistan (Open to remote work)
 
 ## Target Roles
 
